@@ -1,0 +1,31 @@
+plugins {
+    id 'java'
+    id 'org.springframework.boot' version '3.2.5'
+    id 'io.spring.dependency-management' version '1.1.4'
+}
+
+group = 'com.example'
+version = '1.0'
+sourceCompatibility = '17'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // Web (Spring MVC + embedded Tomcat)
+    implementation 'org.springframework.boot:spring-boot-starter-web'
+
+    // Thymeleaf (render HTML)
+    implementation 'org.springframework.boot:spring-boot-starter-thymeleaf'
+
+    // Optional: devtools (auto reload)
+    developmentOnly 'org.springframework.boot:spring-boot-devtools'
+
+    // Test
+    testImplementation 'org.springframework.boot:spring-boot-starter-test'
+}
+
+test {
+    useJUnitPlatform()
+}
